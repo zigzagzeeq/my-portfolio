@@ -1,89 +1,91 @@
-import project1 from "../assets/projects/project-1.jpg";
-import project2 from "../assets/projects/project-2.jpg";
-import project3 from "../assets/projects/project-3.jpg";
-import project4 from "../assets/projects/project-4.jpg";
+import project1 from "../assets/projects/project-1.png";
+import project2 from "../assets/projects/project-2.png";
+import project3 from "../assets/projects/project-3.png";
+import project4 from "../assets/projects/project-4.png";
 
 export const HERO_CONTENT = `
-I am a passionate full stack developer with a knack for crafting robust and scalable 
-web applications. With 5 years of hands-on experience, I have honed my skills in front-end 
-technologies like React and Next.js, as well as back-end technologies like Node.js, MySQL, 
-PostgreSQL, and MongoDB. My goal is to leverage my expertise to create innovative solutions 
+I am currently an intern programmer, contributing to both front-end and back-end development
+for my company’s software. I actively develop using Laravel, React, Next.js, Vue, Vite, and MySQL,
+gaining hands-on experience in building scalable and efficient applications while sharpening my
+full-stack development skills. My goal is to leverage my expertise to create innovative solutions 
 that drive business growth and deliver exceptional user experiences.`;
 
 export const ABOUT_TEXT = `
-I am a dedicated and versatile full stack developer with a passion for creating efficient 
-and user-friendly web applications. With 5 years of professional experience, I have worked 
-with a variety of technologies, including React, Next.js, Node.js, MySQL, PostgreSQL, and 
-MongoDB. My journey in web development began with a deep curiosity for how things work, and 
-it has evolved into a career where I continuously strive to learn and adapt to new challenges. 
-I thrive in collaborative environments and enjoy solving complex problems to deliver high-quality 
-solutions. Outside of coding, I enjoy staying active, exploring new technologies, and 
-contributing to open-source projects.`;
+I’m currently a 3rd-year Bachelor of Computer Science (Artificial Intelligence) student at 
+Universiti Malaya, passionate about full-stack development and solving real-world problems 
+with technology. As an intern programmer, I work on both front-end and back-end development 
+using Laravel, React, Next.js, Vue, Vite, and MySQL, gaining valuable hands-on industry experience.
+Beyond coding, I enjoy editing with Photoshop, watching and playing football, and gaming—activities
+ that keep me creative and energized. I love learning new technologies, collaborating with others, 
+ and continuously challenging myself to grow as both a developer and an individual.`;
 
 export const EXPERIENCES = [
   {
-    year: "2023 - Present",
-    role: "Senior Full Stack Developer",
-    company: "Google Inc.",
-    description: `Led a team in developing and maintaining web applications using JavaScript, React.js, and Node.js. Implemented RESTful APIs and integrated with MongoDB databases. Collaborated with stakeholders to define project requirements and timelines.`,
-    technologies: ["Javascript", "React.js", "Next.js", "mongoDB"],
+    year: "2025 - Present",
+    role: "Intern Programmer",
+    company: "Smart Filing Sdn. Bhd.",
+    description: `Developed and maintained both front-end and back-end features for company software
+                  using Laravel, React, Next.js, Vue, Vite, and MySQL. Built responsive user interfaces
+                  and implemented APIs to support business requirements. Debugged and optimized applications
+                  for performance and scalability. Collaborated with senior developers on system design, 
+                  code reviews, and deployment processes while gaining hands-on experience in full-stack 
+                  development and version control with Git.`,
+    technologies: ["Laravel", "Blade", "Javascript", "React", "Next.js", "Vite.js", "MySQL"],
   },
   {
-    year: "2022 - 2023",
-    role: "Frontend Developer",
-    company: "Adobe",
-    description: `Designed and developed user interfaces for web applications using Next.js and React. Worked closely with backend developers to integrate frontend components with Node.js APIs. Implemented responsive designs and optimized frontend performance.`,
-    technologies: ["HTML", "CSS", "Vue.js", "mySQL"],
+    year: "2025 - Present",
+    role: "Content Creation and Social Media Committee",
+    company: "IEEE University of Malaya",
+    description: `Designed and developed user interfaces for web applications using Next.js and
+                  React. Worked closely with backend developers to integrate frontend components 
+                  with Node.js APIs. Implemented responsive designs and optimized frontend performance.`,
+    technologies: ["Adobe Photoshop", "CapCut"],
   },
   {
-    year: "2021 - 2022",
-    role: "Full Stack Developer",
-    company: "Facebook",
-    description: `Developed and maintained web applications using JavaScript, React.js, and Node.js. Designed and implemented RESTful APIs for data communication. Collaborated with cross-functional teams to deliver high-quality software products on schedule.`,
-    technologies: ["Python", "Svelte", "Three.js", "Postgres"],
-  },
-  {
-    year: "2020 - 2021",
-    role: "Software Engineer",
-    company: "Paypal",
-    description: `Contributed to the development of web applications using JavaScript, React.js, and Node.js. Managed databases and implemented data storage solutions using MongoDB. Worked closely with product managers to prioritize features and enhancements.`,
-    technologies: ["Ruby", "Rails", "PHP", "Sqlite"],
+    year: "2024 - 2025",
+    role: "Media and Graphic Team",
+    company: "KK13 University of Malaya",
+    description: `Developed and maintained web applications using JavaScript, React.js, and 
+                  Node.js. Designed and implemented RESTful APIs for data communication. 
+                  Collaborated with cross-functional teams to deliver high-quality software 
+                  products on schedule.`,
+    technologies: ["Adobe Photoshop", "Adobe Illustrator", "Canva", "Kittl"],
   },
 ];
 
 export const PROJECTS = [
   {
-    title: "E-Commerce Website",
+    title: "Portfolio Website",
     image: project1,
     description:
-      "A fully functional e-commerce website with features like product listing, shopping cart, and user authentication.",
-    technologies: ["HTML", "CSS", "React", "Node.js", "MongoDB"],
+      "A personal portfolio website showcasing projects, skills, and contact information.",
+    technologies: ["React", "Vite.js", "CSS", "Javascript", "Framer Motion"],
   },
   {
-    title: "Task Management App",
+    title: "muziqarchives",
     image: project2,
     description:
-      "An application for managing tasks and projects, with features such as task creation, assignment, and progress tracking.",
-    technologies: ["HTML", "CSS", "Angular", "Firebase"],
+      "An application where I review and archive music albums, offering ratings and detailed insights to help users explore curated music collections.",
+    technologies: ["Laravel", "Blade", "CSS", "Javascript", "MySQL"],
   },
   {
-    title: "Portfolio Website",
+    title: "Robot Emotion Detector",
     image: project3,
     description:
-      "A personal portfolio website showcasing projects, skills, and contact information.",
-    technologies: ["HTML", "CSS", "React", "Bootstrap"],
+      "An application where a robot detects human emotions through a camera, asks the user about their feelings, and responds with personalized suggestions.",
+    technologies: ["ROS", "Python", "OpenCV", "SpeechRecognition"],
   },
   {
-    title: "Blogging Platform",
+    title: "Post.It",
     image: project4,
     description:
-      "A platform for creating and publishing blog posts, with features like rich text editing, commenting, and user profiles.",
-    technologies: ["HTML", "CSS", "Vue.js", "Express", "mySQL"],
+      "An Android application where users can post and view news and reports within the university area.",
+    technologies: ["Android Studio", "Java", "XML", "Firebase", "MySQL"],
   },
 ];
 
 export const CONTACT = {
-  address: "Petaling Jaya, Selangor",
+  address: "Skudai, Johor",
   phoneNo: "+6019-754 4556",
   email: "hardyhaziq08@gmail.com",
 };

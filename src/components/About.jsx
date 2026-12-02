@@ -1,5 +1,5 @@
 import React from 'react'
-import aboutImg from '../assets/haziqProfile.png'
+import aboutImg from '../assets/haziqProfile.jpg'
 import { ABOUT_TEXT } from '../constants'
 import { motion as Motion } from 'framer-motion'
 

@@ -4,20 +4,18 @@ import project3 from "../assets/projects/project-3.png";
 import project4 from "../assets/projects/project-4.png";
 
 export const HERO_CONTENT = `
-I am currently an intern programmer, contributing to both front-end and back-end development
-for my company’s software. I actively develop using Laravel, React, Next.js, Vue, Vite, and MySQL,
-gaining hands-on experience in building scalable and efficient applications while sharpening my
-full-stack development skills. My goal is to leverage my expertise to create innovative solutions 
-that drive business growth and deliver exceptional user experiences.`;
+I am a Computer Science student specialising in Artificial Intelligence, passionate about building intelligent systems and practical software solutions. My experience spans full-stack development, backend engineering, and machine learning, with hands-on involvement in developing web applications and AI-driven projects.
+
+I enjoy exploring how technology can solve real-world problems, from developing scalable applications to building predictive models and intelligent systems. With a strong interest in AI and software engineering, I continuously seek opportunities to learn, experiment, and turn ideas into meaningful solutions.`;
 
 export const ABOUT_TEXT = `
-I’m currently a 3rd-year Bachelor of Computer Science (Artificial Intelligence) student at 
-Universiti Malaya, passionate about full-stack development and solving real-world problems 
-with technology. As an intern programmer, I work on both front-end and back-end development 
-using Laravel, React, Next.js, Vue, Vite, and MySQL, gaining valuable hands-on industry experience.
-Beyond coding, I enjoy editing with Photoshop, watching and playing football, and gaming—activities
- that keep me creative and energized. I love learning new technologies, collaborating with others, 
- and continuously challenging myself to grow as both a developer and an individual.`;
+I’m a final-year Bachelor of Computer Science (Artificial Intelligence) student at Universiti Malaya, passionate about developing intelligent systems and building software that solves real-world problems.
+
+With hands-on industry experience in full-stack and backend development, I have worked with technologies such as Laravel, React, Next.js, Vue.js, JavaScript, and MySQL. Beyond web development, I’m expanding my expertise in Artificial Intelligence, Machine Learning, and data-driven applications through academic and personal projects.
+
+I enjoy exploring new technologies, experimenting with ideas, and turning concepts into practical solutions. Outside of development, I have an interest in graphic design, particularly Photoshop, as well as football and gaming.
+
+I’m always looking for opportunities to learn, collaborate, and challenge myself to become a better engineer and problem solver.`;
 
 export const EXPERIENCES = [
   {
